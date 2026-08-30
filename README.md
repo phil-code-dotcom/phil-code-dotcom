@@ -7,9 +7,9 @@ I build in public and document what I ship.
 ---
 
 ## 💻 What I Build
-- Web2 fundamentals — HTML, CSS, JavaScript (reading/adapting), Python backends
-- Web3 tools — Telegram bots, multi-chain wallet checkers (ETH, BNB, Polygon), NFT lookups
-- Also training as a SOC Analyst — see my [Cybersecurity GitHub](https://github.com/philip-ajik)
+- Web2 fundamentals - HTML, CSS, JavaScript (reading/adapting), Python backends
+- Web3 tools - Telegram bots, multi-chain wallet checkers (ETH, BNB, Polygon), NFT lookups
+- Also training as a SOC Analyst - see my [Cybersecurity GitHub](https://github.com/philip-ajik)
 
 ---
 
