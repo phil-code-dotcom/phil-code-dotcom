@@ -29,7 +29,7 @@ I build in public and document what I ship.
 - 🐦 [X](https://x.com/phil_builds)
 - 📱 [Telegram](https://t.me/phil_code)
 - 🎮 [Discord](https://discord.com/users/1417598425255641189)
-- 📧 philipajik8@gmail.com
+- 📧 philipajik4@gmail.com
 
 ---
 *Building in public. One project at a time.*
